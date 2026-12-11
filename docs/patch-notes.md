@@ -71,3 +71,4 @@
 - patch 61 — cassowary hornbill — neon breakout
 - patch 62 — cassowary hornbill — neon breakout
 - patch 63 — cassowary hornbill — neon breakout
+- patch 69 — cassowary hornbill — neon breakout
