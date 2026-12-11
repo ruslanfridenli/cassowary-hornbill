@@ -59,3 +59,4 @@
 - patch 49 — cassowary hornbill — neon breakout
 - patch 50 — cassowary hornbill — neon breakout
 - patch 51 — cassowary hornbill — neon breakout
+- patch 52 — cassowary hornbill — neon breakout
